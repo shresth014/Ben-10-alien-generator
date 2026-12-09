@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: alien-dna-generator
+    runtime: docker
+    plan: free
+    healthCheckPath: /
